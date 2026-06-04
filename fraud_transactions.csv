@@ -1,0 +1,17 @@
+amount,merchant_category,country,hour,is_international,device_changed,ip_risk_score,customer_age_days,num_transactions_24h,is_fraud
+25,restaurant,US,12,0,0,5,800,2,0
+40,gas,US,9,0,0,10,1200,1,0
+55,coffee,US,8,0,0,2,500,3,0
+120,groceries,US,18,0,0,15,900,4,0
+5000,electronics,RU,2,1,1,95,20,15,1
+7000,luxury,CN,1,1,1,90,10,20,1
+8500,jewelry,RU,3,1,1,98,5,25,1
+9500,crypto,RU,0,1,1,99,2,30,1
+60,restaurant,US,13,0,0,4,1500,2,0
+80,gas,CA,10,0,0,8,1000,2,0
+10000,crypto,CN,1,1,1,100,1,40,1
+4500,electronics,RU,4,1,1,92,15,18,1
+90,groceries,US,17,0,0,12,1100,3,0
+35,coffee,US,7,0,0,3,1300,1,0
+6000,luxury,CN,2,1,1,97,8,22,1
+70,restaurant,US,11,0,0,6,1400,2,0
